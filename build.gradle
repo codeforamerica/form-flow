@@ -1,5 +1,5 @@
 plugins {
-    id 'org.springframework.boot' version '4.1.2'
+    id 'org.springframework.boot' version '4.1.3'
     id 'io.spring.dependency-management' version '1.1.7'
     id 'java-library'
     id 'maven-publish'
@@ -125,7 +125,7 @@ repositories {
 
 // Override the Spring Framework version from the Spring Boot BOM so every module
 // (core, aop, tx, test, ...) moves together; mixing versions causes NoSuchMethodErrors.
-ext['spring-framework.version'] = '7.0.10'
+ext['spring-framework.version'] = '7.0.11'
 
 dependencyManagement {
     dependencies {
@@ -150,11 +150,11 @@ dependencyManagement {
         dependency 'io.netty:netty-handler:4.2.20.Final'
         dependency 'io.projectreactor.netty:reactor-netty-core:1.3.8'
         dependency 'io.projectreactor.netty:reactor-netty-http:1.3.8'
-        dependency 'org.springframework.security:spring-security-core:7.1.2'
-        dependency 'org.springframework.security:spring-security-config:7.1.2'
-        dependency 'org.springframework.security:spring-security-web:7.1.2'
-        dependency 'org.springframework.security:spring-security-crypto:7.1.2'
-        dependency 'org.springframework.integration:spring-integration-core:7.1.2'
+        dependency 'org.springframework.security:spring-security-core:7.1.3'
+        dependency 'org.springframework.security:spring-security-config:7.1.3'
+        dependency 'org.springframework.security:spring-security-web:7.1.3'
+        dependency 'org.springframework.security:spring-security-crypto:7.1.3'
+        dependency 'org.springframework.integration:spring-integration-core:7.1.3'
         dependency 'org.springframework.data:spring-data-jpa:4.1.2'
         dependency 'org.apache.httpcomponents.core5:httpcore5:5.4.4'
         dependency 'org.apache.httpcomponents.core5:httpcore5-h2:5.4.4'
@@ -170,7 +170,7 @@ dependencyManagement {
 dependencies {
     implementation 'org.springframework.boot:spring-boot-starter-data-jpa'
     api 'org.springframework.boot:spring-boot-starter-thymeleaf'
-    implementation 'org.springframework.integration:spring-integration-ws:7.1.2'
+    implementation 'org.springframework.integration:spring-integration-ws:7.1.3'
     implementation 'com.google.guava:guava:33.8.0-jre'
     implementation 'org.springframework.boot:spring-boot-starter-web'
     implementation 'org.springframework.boot:spring-boot-starter-validation'
