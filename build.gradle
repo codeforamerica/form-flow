@@ -129,7 +129,7 @@ ext['spring-framework.version'] = '7.0.11'
 
 dependencyManagement {
     dependencies {
-        dependency 'org.apache.tomcat.embed:tomcat-embed-core:11.0.27'
+        dependency 'org.apache.tomcat.embed:tomcat-embed-core:11.0.29'
         dependency 'org.apache.tomcat.embed:tomcat-embed-el:11.0.29'
         dependency 'org.apache.tomcat.embed:tomcat-embed-websocket:11.0.29'
         dependency 'org.apache.logging.log4j:log4j-core:2.26.1'
