@@ -188,7 +188,7 @@ dependencies {
     implementation 'org.springframework.boot:spring-boot-session-jdbc'
     implementation 'org.flywaydb:flyway-core:11.20.3'
     implementation "org.flywaydb:flyway-database-postgresql:11.20.3"
-    implementation 'org.webjars.npm:dropzone:5.9.3'
+    implementation 'org.webjars.npm:dropzone:6.3.5'
     implementation 'software.amazon.awssdk:s3:2.59.13'
     implementation 'com.smartystreets.api:smartystreets-java-sdk:7.4.0'
     implementation 'com.github.librepdf:openpdf:3.0.6'
