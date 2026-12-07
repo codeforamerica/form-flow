@@ -126,6 +126,8 @@ repositories {
 // Override the Spring Framework version from the Spring Boot BOM so every module
 // (core, aop, tx, test, ...) moves together; mixing versions causes NoSuchMethodErrors.
 ext['spring-framework.version'] = '7.0.11'
+// Override Hibernate ORM version managed by the Spring Boot BOM (CVE fix)
+ext['hibernate.version'] = '7.4.17.Final'
 
 dependencyManagement {
     dependencies {
