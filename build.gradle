@@ -192,7 +192,7 @@ dependencies {
     implementation 'org.webjars.npm:dropzone:6.3.5'
     implementation 'software.amazon.awssdk:s3:2.59.15'
     implementation 'com.smartystreets.api:smartystreets-java-sdk:7.4.0'
-    implementation 'com.github.librepdf:openpdf:3.0.7'
+    implementation 'com.github.librepdf:openpdf:4.0.0'
     implementation 'org.yaml:snakeyaml:2.7'
     implementation 'com.google.crypto.tink:tink:1.24.0'
     implementation 'org.springframework.session:spring-session-jdbc'
