@@ -144,7 +144,7 @@ dependencyManagement {
         dependency 'tools.jackson.core:jackson-core:3.3.0'
         dependency 'tools.jackson.core:jackson-databind:3.3.0'
         dependency 'io.netty:netty-buffer:4.2.22.Final'
-        dependency 'io.netty:netty-codec-compression:4.2.21.Final'
+        dependency 'io.netty:netty-codec-compression:4.2.22.Final'
         dependency 'io.netty:netty-codec-dns:4.2.21.Final'
         dependency 'io.netty:netty-codec-http:4.2.22.Final'
         dependency 'io.netty:netty-codec-http2:4.2.22.Final'
@@ -190,7 +190,7 @@ dependencies {
     implementation 'org.flywaydb:flyway-core:11.20.3'
     implementation "org.flywaydb:flyway-database-postgresql:11.20.3"
     implementation 'org.webjars.npm:dropzone:6.3.5'
-    implementation 'software.amazon.awssdk:s3:2.60.0'
+    implementation 'software.amazon.awssdk:s3:2.60.1'
     implementation 'com.smartystreets.api:smartystreets-java-sdk:7.5.0'
     implementation 'com.github.librepdf:openpdf:3.0.7'
     implementation 'org.yaml:snakeyaml:2.7'
