@@ -9,6 +9,9 @@ updates:
     ignore:
       - dependency-name: "org.flywaydb*"
         update-types: ["version-update:semver-major"]
+      # OpenPDF 4.x requires Java 25; form-flow targets Java 21, so stay on 3.0.x
+      - dependency-name: "com.github.librepdf:openpdf"
+        update-types: ["version-update:semver-major"]
       - dependency-name: "com.amazonaws:aws-java-sdk-s3"
         update-types: ["version-update:semver-patch"]
   - package-ecosystem: "github-actions"
