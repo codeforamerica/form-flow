@@ -131,9 +131,9 @@ ext['hibernate.version'] = '7.4.17.Final'
 
 dependencyManagement {
     dependencies {
-        dependency 'org.apache.tomcat.embed:tomcat-embed-core:11.0.29'
+        dependency 'org.apache.tomcat.embed:tomcat-embed-core:11.0.30'
         dependency 'org.apache.tomcat.embed:tomcat-embed-el:11.0.29'
-        dependency 'org.apache.tomcat.embed:tomcat-embed-websocket:11.0.29'
+        dependency 'org.apache.tomcat.embed:tomcat-embed-websocket:11.0.30'
         dependency 'org.apache.logging.log4j:log4j-core:2.26.1'
         dependency 'org.apache.logging.log4j:log4j-api:2.26.1'
         dependency 'org.apache.logging.log4j:log4j-to-slf4j:2.26.1'
@@ -142,7 +142,7 @@ dependencyManagement {
         dependency 'com.fasterxml.jackson.core:jackson-core:2.23.1'
         dependency 'com.fasterxml.jackson.core:jackson-databind:2.23.1'
         dependency 'tools.jackson.core:jackson-core:3.3.1'
-        dependency 'tools.jackson.core:jackson-databind:3.3.0'
+        dependency 'tools.jackson.core:jackson-databind:3.3.1'
         dependency 'io.netty:netty-buffer:4.2.22.Final'
         dependency 'io.netty:netty-codec-compression:4.2.22.Final'
         dependency 'io.netty:netty-codec-dns:4.2.22.Final'
@@ -159,7 +159,7 @@ dependencyManagement {
         dependency 'org.springframework.security:spring-security-crypto:7.2.0'
         dependency 'org.springframework.integration:spring-integration-core:7.2.0'
         dependency 'org.springframework.data:spring-data-jpa:4.2.0'
-        dependency 'org.apache.httpcomponents.core5:httpcore5:5.5'
+        dependency 'org.apache.httpcomponents.core5:httpcore5:5.5.1'
         dependency 'org.apache.httpcomponents.core5:httpcore5-h2:5.5'
         dependency 'org.apache.httpcomponents.client5:httpclient5:5.6.6'
         dependency 'io.projectreactor:reactor-core:3.9.0'
@@ -190,7 +190,7 @@ dependencies {
     implementation 'org.flywaydb:flyway-core:11.20.3'
     implementation "org.flywaydb:flyway-database-postgresql:11.20.3"
     implementation 'org.webjars.npm:dropzone:6.3.5'
-    implementation 'software.amazon.awssdk:s3:2.60.2'
+    implementation 'software.amazon.awssdk:s3:2.60.3'
     implementation 'com.smartystreets.api:smartystreets-java-sdk:7.5.0'
     implementation 'com.github.librepdf:openpdf:3.0.7'
     implementation 'org.yaml:snakeyaml:2.7'
