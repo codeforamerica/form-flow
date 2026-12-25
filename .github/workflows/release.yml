@@ -132,7 +132,7 @@ jobs:
           repositories: form-flow
       - name: Open snapshot version bump PR
         id: version_bump_pr
-        uses: peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1 # v8.1.3
+        uses: peter-evans/create-pull-request@197560e40247a4a511e4a792e6dbcfbcabd37b03 # v8.1.4
         with:
           token: ${{ steps.version_bump_token.outputs.token }}
           branch: bump-snapshot-to-${{ env.NEW_SNAPSHOT_VERSION }}
